@@ -1,0 +1,23 @@
+artifact_path: file:c:/Users/Usuario/Desktop/Nahu/Practia-preparacion/mushrooms-RandomForest/mlruns/1/models/m-80aa280ace5845e2b7d05e8ae44efdc1/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.2
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.1
+    skops_trusted_types: null
+mlflow_version: 3.12.0
+model_id: m-80aa280ace5845e2b7d05e8ae44efdc1
+model_size_bytes: 510917
+model_uuid: m-80aa280ace5845e2b7d05e8ae44efdc1
+prompts: null
+run_id: ef4eca6b99a0454f9a88e7e79eecc2b9
+utc_time_created: '2026-05-30 21:49:31.706201'
